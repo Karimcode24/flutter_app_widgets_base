@@ -49,7 +49,7 @@ class MainApp extends StatelessWidget {
                   Icon(Icons.home, color: Colors.blue, size: 40),
                   Icon(Icons.star, color: Colors.amber, size: 40),
                   Icon(Icons.settings, color: Colors.grey, size: 40),
-                  Icon(Icons.person, color: Colors.teal, size: 40),
+                  // Icon(Icons.person, color: Colors.teal, size: 40), // supprimée
                 ],
               ),
               SizedBox(height: 20),
